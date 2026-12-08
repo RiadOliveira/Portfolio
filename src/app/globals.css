@@ -4,6 +4,54 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+@property --bg-base {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #20315f;
+}
+
+@property --blue-tone {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #4056f4;
+}
+
+@property --red-tone {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #e71d36;
+}
+
+@property --glow-blue-top {
+  syntax: '<percentage>';
+  inherits: true;
+  initial-value: 85%;
+}
+
+@property --glow-blue-bottom {
+  syntax: '<percentage>';
+  inherits: true;
+  initial-value: 62%;
+}
+
+@property --glow-red {
+  syntax: '<percentage>';
+  inherits: true;
+  initial-value: 68%;
+}
+
+@property --glow-wash {
+  syntax: '<percentage>';
+  inherits: true;
+  initial-value: 0%;
+}
+
+@property --glow-tail {
+  syntax: '<number>';
+  inherits: true;
+  initial-value: 0.5;
+}
+
 @theme {
   --color-primary: #4056f4;
   --color-secondary: #e71d36;
@@ -17,6 +65,41 @@
 }
 
 @layer base {
+  :root {
+    --bg-base: color-mix(in oklab, var(--color-primary) 60%, black);
+    --blue-tone: var(--color-primary);
+    --red-tone: var(--color-secondary);
+    --glow-blue-top: 85%;
+    --glow-blue-bottom: 62%;
+    --glow-red: 68%;
+    --glow-wash: 0%;
+    --glow-tail: 0.5;
+
+    transition:
+      --bg-base 0.3s ease,
+      --blue-tone 0.3s ease,
+      --red-tone 0.3s ease,
+      --glow-blue-top 0.3s ease,
+      --glow-blue-bottom 0.3s ease,
+      --glow-red 0.3s ease,
+      --glow-wash 0.3s ease,
+      --glow-tail 0.3s ease;
+  }
+
+  :root.dark {
+    --bg-base: color-mix(in oklab, var(--color-primary) 20%, black);
+    --blue-tone: color-mix(in oklab, var(--color-primary) 86%, var(--color-secondary));
+    --red-tone: color-mix(in oklab, var(--color-secondary) 82%, var(--color-primary));
+    --glow-blue-top: 56%;
+    --glow-blue-bottom: 42%;
+    --glow-red: 56%;
+    --glow-wash: 16%;
+    --glow-tail: 0.42;
+  }
+
+  html {
+    background-color: var(--bg-base);
+  }
 
   html,
   body {
@@ -35,10 +118,15 @@
   dialog {
     @apply bg-dark/60 size-full max-h-none max-w-none;
   }
+
+  @media (prefers-reduced-motion: reduce) {
+    :root {
+      transition: none;
+    }
+  }
 }
 
 @layer utilities {
-
   .loader {
     @apply relative flex w-full max-w-30 items-center justify-center md:max-w-40;
   }
@@ -69,12 +157,37 @@
     filter: drop-shadow(0 0 1rem rgba(240, 247, 244, 0.3));
   }
 
-  .animated-gradient {
-    background: linear-gradient(135deg,
-        var(--color-primary) 0%,
-        var(--color-secondary) 100%);
-    background-size: 200% 200%;
-    animation: animate-gradient 5s ease-in-out infinite;
+  .app-background {
+    --red-shape: 60% 65% at 90% 90%;
+    --red-scale: 1;
+    --blue-top-shape: 65% 60% at 10% 15%;
+    --blue-bottom-shape: 55% 55% at 0% 100%;
+
+    background:
+      radial-gradient(var(--red-shape),
+        color-mix(in oklab,
+          var(--red-tone) calc(var(--glow-red) * var(--red-scale)),
+          transparent),
+        color-mix(in oklab,
+          var(--red-tone) calc(var(--glow-red) * var(--red-scale) * var(--glow-tail)),
+          transparent) 50%,
+        transparent),
+      radial-gradient(var(--blue-top-shape),
+        color-mix(in oklab, var(--blue-tone) var(--glow-blue-top), transparent),
+        color-mix(in oklab,
+          var(--blue-tone) calc(var(--glow-blue-top) * var(--glow-tail)),
+          transparent) 50%,
+        transparent),
+      radial-gradient(var(--blue-bottom-shape),
+        color-mix(in oklab, var(--blue-tone) var(--glow-blue-bottom), transparent),
+        color-mix(in oklab,
+          var(--blue-tone) calc(var(--glow-blue-bottom) * var(--glow-tail)),
+          transparent) 50%,
+        transparent),
+      radial-gradient(120% 100% at 50% 50%,
+        color-mix(in oklab, var(--blue-tone) var(--glow-wash), transparent),
+        transparent),
+      var(--bg-base);
   }
 
   .animated-modal {
@@ -197,13 +310,36 @@
     }
   }
 
-  body:has(dialog[open]) .animated-gradient {
-    animation-play-state: paused;
+  .app-background {
+    --red-shape: 60% 65% at 90% 90%;
+    --red-scale: 1;
+    --blue-top-shape: 65% 60% at 10% 15%;
+    --blue-bottom-shape: 55% 55% at 0% 100%;
+
+    background:
+      radial-gradient(var(--red-shape),
+        color-mix(in oklab,
+          var(--color-secondary) calc(var(--glow-red) * var(--red-scale)),
+          transparent),
+        transparent),
+      radial-gradient(var(--blue-top-shape),
+        color-mix(in oklab, var(--color-primary) var(--glow-blue-top), transparent),
+        transparent),
+      radial-gradient(var(--blue-bottom-shape),
+        color-mix(in oklab, var(--color-primary) var(--glow-blue-bottom), transparent),
+        transparent),
+      radial-gradient(120% 100% at 50% 50%,
+        color-mix(in oklab, var(--color-primary) var(--glow-wash), transparent),
+        transparent),
+      var(--bg-base);
   }
 
-  @media (prefers-reduced-motion: reduce) {
-    .animated-gradient {
-      animation: none;
+  @media (width < 40rem) {
+    .app-background {
+      --red-shape: 90% 32% at 100% 100%;
+      --red-scale: 0.7;
+      --blue-top-shape: 130% 42% at 65% 0%;
+      --blue-bottom-shape: 70% 35% at 0% 100%;
     }
   }
 }
@@ -220,18 +356,6 @@
       black 24px,
       black calc(100% - 24px),
       transparent);
-}
-
-@keyframes animate-gradient {
-
-  0%,
-  100% {
-    background-position: 15% 15%;
-  }
-
-  50% {
-    background-position: 65% 65%;
-  }
 }
 
 @keyframes pulse-loop {
