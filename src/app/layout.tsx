@@ -9,6 +9,7 @@ import { POPPINS, SPACE_GROTESK } from '@/constants/fonts';
 import { cn } from 'cn';
 
 import ThemeButton from '@/components/button/theme';
+import ExternalLink from '@/components/externalLink';
 import ImageContainer from '@/components/imageContainer';
 import TechnologyStack from './_technologyStack';
 
@@ -75,11 +76,9 @@ function HeaderContainer() {
 
 function SocialLink({ Icon, name, href, colorStyles }: SocialData) {
   return (
-    <a
+    <ExternalLink
       key={name}
       href={href}
-      target="_blank"
-      rel="noopener noreferrer"
       aria-label={name}
       className={cn(
         'group border-light/15 bg-dark/15 flex size-9.25 flex-col items-center justify-center gap-2 rounded-lg border bg-clip-padding p-1 transition duration-300 sm:size-9.5 md:size-11.5 lg:size-21 lg:shadow-md lg:shadow-black/15 2xl:size-26',
@@ -92,6 +91,6 @@ function SocialLink({ Icon, name, href, colorStyles }: SocialData) {
       />
 
       <span className="text-sm font-semibold max-lg:hidden">{name}</span>
-    </a>
+    </ExternalLink>
   );
 }

@@ -2,13 +2,15 @@
 
 import type { AnchorHTMLAttributes, MouseEventHandler } from 'react';
 
+import ExternalLink from '@/components/externalLink';
+
 export default function ReadmeLink(
   props: AnchorHTMLAttributes<HTMLAnchorElement>,
 ) {
   const internalLink = props.href?.startsWith('#');
 
   if (internalLink) return <a onClick={handleInternalLink} {...props} />;
-  return <a target="_blank" rel="noopener noreferrer" {...props} />;
+  return <ExternalLink {...props} />;
 }
 
 const handleInternalLink: MouseEventHandler<HTMLAnchorElement> = (event) => {

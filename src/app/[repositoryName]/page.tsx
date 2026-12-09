@@ -13,6 +13,7 @@ import { findRepositoryFromParams } from '@/utils/findRepositoryFromParams';
 import Link from 'next/link';
 import Image from 'next/image';
 import MainTitle from '@/components/mainTitle';
+import ExternalLink from '@/components/externalLink';
 import ImageContainer from '@/components/imageContainer';
 import ToggleModalButton from '@/components/button/toggleModal';
 import RepositoryFeatures from './_features';
@@ -106,15 +107,13 @@ function ActionButtons({ repositoryName }: { repositoryName: string }) {
           </span>
         </ToggleModalButton>
 
-        <a
-          target="_blank"
-          rel="noopener noreferrer"
+        <ExternalLink
           href={URL_GENERATOR.repositoryPage(repositoryName)}
           className="flex h-10.5 items-center justify-center gap-2 rounded-md bg-gray-800/90 px-3 shadow transition-normal duration-200 hover:scale-106 active:scale-106 xl:h-12 xl:px-4"
         >
           <FaGithub className="size-6 xl:size-7.5" />
           <span className="text-base font-semibold xl:text-lg">Github</span>
-        </a>
+        </ExternalLink>
       </div>
     </div>
   );
