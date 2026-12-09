@@ -25,7 +25,7 @@ export default async function Page() {
     <>
       <MainTitle>Portfolio Projects</MainTitle>
 
-      <ul className="no-scrollbar scroll-fade mt-1 grid snap-y scroll-pt-3.5 gap-5 overflow-y-scroll px-2.5 pt-3.5 pb-8 xl:grid-cols-2">
+      <ul className="no-scrollbar scroll-fade mt-1 grid gap-5 overflow-y-scroll px-2.5 pt-3.5 pb-8 max-sm:snap-y max-sm:scroll-pt-3.5 xl:grid-cols-2">
         {repositories.map((repository, index) => (
           <RepositoryCard
             key={repository.id}
@@ -43,18 +43,21 @@ function RepositoryCard({ repository, isAboveTheFold }: RepositoryCardProps) {
   const { card } = COLORS_DATA[showcase.highlightColor];
 
   return (
-    <li className="snap-center sm:snap-start">
+    <li className="max-sm:snap-center">
       <Link
         href={`/${name}`}
         className={cn(
           card,
-          'border-light/25 bg-dark/25 block space-y-2 overflow-hidden rounded-lg border bg-linear-to-t bg-clip-padding pb-4 shadow-md shadow-black/15 duration-200 hover:scale-102 hover:shadow-lg active:scale-102 active:shadow-lg',
+          'border-light/25 bg-dark/25 block space-y-2 overflow-hidden rounded-lg border bg-linear-to-t bg-clip-padding pb-4 shadow-md shadow-black/15 transition-transform duration-200 hover:scale-102 hover:shadow-lg active:scale-102 active:shadow-lg',
         )}
       >
         <ImageContainer
           src={URL_GENERATOR.repositoryImage(showcase)}
           alt={name}
-          sizes={{ defaultSize: '100%' }}
+          sizes={{
+            defaultSize: '420px',
+            widthThreshholds: { sm: '90vw', lg: '50vw' },
+          }}
           loading={isAboveTheFold ? 'eager' : 'lazy'}
           className="aspect-video w-full overflow-hidden rounded-br-4xl shadow"
         />
