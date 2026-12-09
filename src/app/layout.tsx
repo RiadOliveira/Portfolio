@@ -51,7 +51,7 @@ function HeaderContainer() {
         }}
         loading="eager"
         fetchPriority="high"
-        className="ring-light/20 size-26 overflow-hidden rounded-2xl ring-2 sm:size-30 md:size-34 lg:size-40 2xl:size-48"
+        className="from-light/60 via-light/35 to-light/10 size-26 overflow-hidden rounded-2xl rounded-br-4xl border-2 border-transparent bg-linear-to-br bg-origin-border shadow-xl shadow-black/25 sm:size-30 md:size-34 lg:size-40 lg:border-3 2xl:size-48 2xl:border-4"
       />
 
       <div className="flex flex-col py-1 max-sm:justify-between sm:gap-3 sm:py-2 lg:w-full lg:items-center lg:gap-10 lg:pt-3">

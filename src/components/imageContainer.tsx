@@ -19,15 +19,15 @@ type SizeDefinition = {
 };
 
 type Props = Omit<ImageProps, 'fill' | 'sizes'> & {
-  imageStyles?: string;
   sizes: SizeDefinition;
+  imageClassName?: string;
 };
 
 export default function ImageContainer({
   alt,
   children,
   className,
-  imageStyles,
+  imageClassName,
   sizes: { defaultSize, widthThreshholds = {} },
   ...props
 }: Props) {
@@ -40,9 +40,9 @@ export default function ImageContainer({
   return (
     <div className={cn('relative', className)}>
       <Image
-        alt={alt}
-        className={imageStyles}
         fill
+        alt={alt}
+        className={imageClassName}
         sizes={`${sizesDefinition}${defaultSize}`}
         {...props}
       />
