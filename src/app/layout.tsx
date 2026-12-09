@@ -16,7 +16,7 @@ export default function RootLayout({ children }: DefaultProps) {
   return (
     <html lang="en" className={`${POPPINS} ${SPACE_GROTESK}`}>
       <body className="antialiased">
-        <div className="app-background flex h-dvh p-2.5 max-sm:flex-col sm:items-center sm:justify-center sm:gap-6 md:p-3.5 lg:gap-20 lg:p-6 xl:gap-8 2xl:gap-20">
+        <div className="app-background flex h-dvh p-2.5 max-sm:flex-col sm:items-center sm:justify-center sm:gap-6 md:p-3.5 lg:gap-20 lg:p-6 xl:gap-8 2xl:gap-24">
           <HeaderContainer />
 
           <main className="bg-light/10 dark:bg-light/8 border-light/10 relative flex flex-1 flex-col overflow-y-hidden rounded-lg border px-4 shadow-lg shadow-black/10 transition-colors duration-300 sm:h-full sm:max-h-100 sm:max-w-[54%] md:max-h-11/12 lg:max-w-122 lg:px-6 xl:max-w-220.5 2xl:max-w-222.5">

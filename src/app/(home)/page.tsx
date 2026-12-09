@@ -48,7 +48,7 @@ function RepositoryCard({ repository, isAboveTheFold }: RepositoryCardProps) {
         href={`/${name}`}
         className={cn(
           card,
-          'block h-full space-y-2 rounded-lg bg-linear-to-br from-70% pb-4 shadow-md duration-200 hover:scale-102 hover:shadow-lg active:scale-102 active:shadow-lg',
+          'border-light/25 bg-dark/25 block space-y-2 overflow-hidden rounded-lg border bg-linear-to-t bg-clip-padding pb-4 shadow-md shadow-black/15 duration-200 hover:scale-102 hover:shadow-lg active:scale-102 active:shadow-lg',
         )}
       >
         <ImageContainer
@@ -56,7 +56,7 @@ function RepositoryCard({ repository, isAboveTheFold }: RepositoryCardProps) {
           alt={name}
           sizes={{ defaultSize: '100%' }}
           loading={isAboveTheFold ? 'eager' : 'lazy'}
-          className="aspect-video w-full overflow-hidden rounded-t-md rounded-br-4xl shadow"
+          className="aspect-video w-full overflow-hidden rounded-br-4xl shadow"
         />
 
         <div className="space-y-2 px-3">

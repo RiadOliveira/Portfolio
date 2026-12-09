@@ -5,8 +5,8 @@ type ColorsData = { [key in HighlightColor]: ColorStyles<key> };
 
 export const COLORS_DATA: ColorsData = {
   red: {
-    card: 'from-red-600/60 hover:from-red-600/80 active:from-red-600/80',
-    container: 'bg-red-500/45',
+    container: 'bg-red-500/25',
+    card: 'from-red-500/40 hover:from-red-500/50 active:from-red-500/50 hover:border-red-300/60 active:border-red-300/60',
     modal: 'from-red-600 to-red-500 shadow-red-700/40',
     scrollbar:
       '[--scrollbar-thumb:var(--color-red-600)] dark:[--scrollbar-thumb:var(--color-red-400)]',
@@ -16,8 +16,8 @@ export const COLORS_DATA: ColorsData = {
     },
   },
   orange: {
-    card: 'from-orange-600/60 hover:from-orange-600/80 active:from-orange-600/80',
-    container: 'bg-orange-500/45',
+    container: 'bg-orange-500/25',
+    card: 'from-orange-500/40 hover:from-orange-500/50 active:from-orange-500/50 hover:border-orange-300/60 active:border-orange-300/60',
     modal: 'from-orange-600 to-orange-500 shadow-orange-700/40',
     scrollbar:
       '[--scrollbar-thumb:var(--color-orange-600)] dark:[--scrollbar-thumb:var(--color-orange-400)]',
@@ -27,8 +27,8 @@ export const COLORS_DATA: ColorsData = {
     },
   },
   amber: {
-    card: 'from-amber-600/60 hover:from-amber-600/80 active:from-amber-600/80',
-    container: 'bg-amber-500/45',
+    container: 'bg-amber-500/25',
+    card: 'from-amber-500/40 hover:from-amber-500/50 active:from-amber-500/50 hover:border-amber-300/60 active:border-amber-300/60',
     modal: 'from-amber-600 to-amber-500 shadow-amber-700/40',
     scrollbar:
       '[--scrollbar-thumb:var(--color-amber-600)] dark:[--scrollbar-thumb:var(--color-amber-400)]',
@@ -38,8 +38,8 @@ export const COLORS_DATA: ColorsData = {
     },
   },
   yellow: {
-    card: 'from-yellow-600/60 hover:from-yellow-600/80 active:from-yellow-600/80',
-    container: 'bg-yellow-500/45',
+    container: 'bg-yellow-500/25',
+    card: 'from-yellow-500/40 hover:from-yellow-500/50 active:from-yellow-500/50 hover:border-yellow-300/60 active:border-yellow-300/60',
     modal: 'from-yellow-600 to-yellow-500 shadow-yellow-700/40',
     scrollbar:
       '[--scrollbar-thumb:var(--color-yellow-600)] dark:[--scrollbar-thumb:var(--color-yellow-400)]',
@@ -49,8 +49,8 @@ export const COLORS_DATA: ColorsData = {
     },
   },
   lime: {
-    card: 'from-lime-600/60 hover:from-lime-600/80 active:from-lime-600/80',
-    container: 'bg-lime-500/45',
+    container: 'bg-lime-500/25',
+    card: 'from-lime-500/40 hover:from-lime-500/50 active:from-lime-500/50 hover:border-lime-300/60 active:border-lime-300/60',
     modal: 'from-lime-600 to-lime-500 shadow-lime-700/40',
     scrollbar:
       '[--scrollbar-thumb:var(--color-lime-600)] dark:[--scrollbar-thumb:var(--color-lime-400)]',
@@ -60,8 +60,8 @@ export const COLORS_DATA: ColorsData = {
     },
   },
   green: {
-    card: 'from-green-600/60 hover:from-green-600/80 active:from-green-600/80',
-    container: 'bg-green-500/45',
+    container: 'bg-green-500/25',
+    card: 'from-green-500/40 hover:from-green-500/50 active:from-green-500/50 hover:border-green-300/60 active:border-green-300/60',
     modal: 'from-green-600 to-green-500 shadow-green-700/40',
     scrollbar:
       '[--scrollbar-thumb:var(--color-green-600)] dark:[--scrollbar-thumb:var(--color-green-400)]',
@@ -71,8 +71,8 @@ export const COLORS_DATA: ColorsData = {
     },
   },
   emerald: {
-    card: 'from-emerald-600/60 hover:from-emerald-600/80 active:from-emerald-600/80',
-    container: 'bg-emerald-500/45',
+    container: 'bg-emerald-500/25',
+    card: 'from-emerald-500/40 hover:from-emerald-500/50 active:from-emerald-500/50 hover:border-emerald-300/60 active:border-emerald-300/60',
     modal: 'from-emerald-600 to-emerald-500 shadow-emerald-700/40',
     scrollbar:
       '[--scrollbar-thumb:var(--color-emerald-600)] dark:[--scrollbar-thumb:var(--color-emerald-400)]',
@@ -82,8 +82,8 @@ export const COLORS_DATA: ColorsData = {
     },
   },
   teal: {
-    card: 'from-teal-600/60 hover:from-teal-600/80 active:from-teal-600/80',
-    container: 'bg-teal-500/45',
+    container: 'bg-teal-500/25',
+    card: 'from-teal-500/40 hover:from-teal-500/50 active:from-teal-500/50 hover:border-teal-300/60 active:border-teal-300/60',
     modal: 'from-teal-600 to-teal-500 shadow-teal-700/40',
     scrollbar:
       '[--scrollbar-thumb:var(--color-teal-600)] dark:[--scrollbar-thumb:var(--color-teal-400)]',
@@ -93,8 +93,8 @@ export const COLORS_DATA: ColorsData = {
     },
   },
   cyan: {
-    card: 'from-cyan-600/60 hover:from-cyan-600/80 active:from-cyan-600/80',
-    container: 'bg-cyan-500/45',
+    container: 'bg-cyan-500/25',
+    card: 'from-cyan-500/40 hover:from-cyan-500/50 active:from-cyan-500/50 hover:border-cyan-300/60 active:border-cyan-300/60',
     modal: 'from-cyan-600 to-cyan-500 shadow-cyan-700/40',
     scrollbar:
       '[--scrollbar-thumb:var(--color-cyan-600)] dark:[--scrollbar-thumb:var(--color-cyan-400)]',
@@ -104,8 +104,8 @@ export const COLORS_DATA: ColorsData = {
     },
   },
   sky: {
-    card: 'from-sky-600/60 hover:from-sky-600/80 active:from-sky-600/80',
-    container: 'bg-sky-500/45',
+    container: 'bg-sky-500/25',
+    card: 'from-sky-500/40 hover:from-sky-500/50 active:from-sky-500/50 hover:border-sky-300/60 active:border-sky-300/60',
     modal: 'from-sky-600 to-sky-500 shadow-sky-700/40',
     scrollbar:
       '[--scrollbar-thumb:var(--color-sky-600)] dark:[--scrollbar-thumb:var(--color-sky-400)]',
@@ -115,8 +115,8 @@ export const COLORS_DATA: ColorsData = {
     },
   },
   blue: {
-    card: 'from-blue-600/60 hover:from-blue-600/80 active:from-blue-600/80',
-    container: 'bg-blue-500/45',
+    container: 'bg-blue-500/25',
+    card: 'from-blue-500/40 hover:from-blue-500/50 active:from-blue-500/50 hover:border-blue-300/60 active:border-blue-300/60',
     modal: 'from-blue-600 to-blue-500 shadow-blue-700/40',
     scrollbar:
       '[--scrollbar-thumb:var(--color-blue-600)] dark:[--scrollbar-thumb:var(--color-blue-400)]',
@@ -126,8 +126,8 @@ export const COLORS_DATA: ColorsData = {
     },
   },
   indigo: {
-    card: 'from-indigo-600/60 hover:from-indigo-600/80 active:from-indigo-600/80',
-    container: 'bg-indigo-500/45',
+    container: 'bg-indigo-500/25',
+    card: 'from-indigo-500/40 hover:from-indigo-500/50 active:from-indigo-500/50 hover:border-indigo-300/60 active:border-indigo-300/60',
     modal: 'from-indigo-600 to-indigo-500 shadow-indigo-700/40',
     scrollbar:
       '[--scrollbar-thumb:var(--color-indigo-600)] dark:[--scrollbar-thumb:var(--color-indigo-400)]',
@@ -137,8 +137,8 @@ export const COLORS_DATA: ColorsData = {
     },
   },
   violet: {
-    card: 'from-violet-600/60 hover:from-violet-600/80 active:from-violet-600/80',
-    container: 'bg-violet-500/45',
+    container: 'bg-violet-500/25',
+    card: 'from-violet-500/40 hover:from-violet-500/50 active:from-violet-500/50 hover:border-violet-300/60 active:border-violet-300/60',
     modal: 'from-violet-600 to-violet-500 shadow-violet-700/40',
     scrollbar:
       '[--scrollbar-thumb:var(--color-violet-600)] dark:[--scrollbar-thumb:var(--color-violet-400)]',
@@ -148,8 +148,8 @@ export const COLORS_DATA: ColorsData = {
     },
   },
   purple: {
-    card: 'from-purple-600/60 hover:from-purple-600/80 active:from-purple-600/80',
-    container: 'bg-purple-500/45',
+    container: 'bg-purple-500/25',
+    card: 'from-purple-500/40 hover:from-purple-500/50 active:from-purple-500/50 hover:border-purple-300/60 active:border-purple-300/60',
     modal: 'from-purple-600 to-purple-500 shadow-purple-700/40',
     scrollbar:
       '[--scrollbar-thumb:var(--color-purple-600)] dark:[--scrollbar-thumb:var(--color-purple-400)]',
@@ -159,8 +159,8 @@ export const COLORS_DATA: ColorsData = {
     },
   },
   fuchsia: {
-    card: 'from-fuchsia-600/60 hover:from-fuchsia-600/80 active:from-fuchsia-600/80',
-    container: 'bg-fuchsia-500/45',
+    container: 'bg-fuchsia-500/25',
+    card: 'from-fuchsia-500/40 hover:from-fuchsia-500/50 active:from-fuchsia-500/50 hover:border-fuchsia-300/60 active:border-fuchsia-300/60',
     modal: 'from-fuchsia-600 to-fuchsia-500 shadow-fuchsia-700/40',
     scrollbar:
       '[--scrollbar-thumb:var(--color-fuchsia-600)] dark:[--scrollbar-thumb:var(--color-fuchsia-400)]',
@@ -170,8 +170,8 @@ export const COLORS_DATA: ColorsData = {
     },
   },
   pink: {
-    card: 'from-pink-600/60 hover:from-pink-600/80 active:from-pink-600/80',
-    container: 'bg-pink-500/45',
+    container: 'bg-pink-500/25',
+    card: 'from-pink-500/40 hover:from-pink-500/50 active:from-pink-500/50 hover:border-pink-300/60 active:border-pink-300/60',
     modal: 'from-pink-600 to-pink-500 shadow-pink-700/40',
     scrollbar:
       '[--scrollbar-thumb:var(--color-pink-600)] dark:[--scrollbar-thumb:var(--color-pink-400)]',
@@ -181,8 +181,8 @@ export const COLORS_DATA: ColorsData = {
     },
   },
   rose: {
-    card: 'from-rose-600/60 hover:from-rose-600/80 active:from-rose-600/80',
-    container: 'bg-rose-500/45',
+    container: 'bg-rose-500/25',
+    card: 'from-rose-500/40 hover:from-rose-500/50 active:from-rose-500/50 hover:border-rose-300/60 active:border-rose-300/60',
     modal: 'from-rose-600 to-rose-500 shadow-rose-700/40',
     scrollbar:
       '[--scrollbar-thumb:var(--color-rose-600)] dark:[--scrollbar-thumb:var(--color-rose-400)]',
