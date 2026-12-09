@@ -12,8 +12,8 @@ type UserData = {
   login: string;
   fullName: string;
   avatar: `${typeof GITHUB_URLS.avatar}/${number}?v=4`;
-  socials: SocialData[];
   mainStack: Technology[];
+  socials: SocialData[];
 };
 
 export const USER_DATA: UserData = {
@@ -22,6 +22,7 @@ export const USER_DATA: UserData = {
   login: 'RiadOliveira',
   fullName: 'Ríad Oliveira de Morais',
   avatar: `${GITHUB_URLS.avatar}/69125013?v=4`,
+  mainStack: ['React', 'NextJs', 'Expo', 'NodeJs', 'Java', 'Spring'],
   socials: [
     {
       Icon: TbFileCv,
@@ -59,5 +60,4 @@ export const USER_DATA: UserData = {
         'hover:bg-green-500/60 hover:border-green-300/60 active:bg-green-500/60 active:border-green-300/60',
     },
   ],
-  mainStack: ['React', 'NextJs', 'Expo', 'NodeJs', 'Java', 'Spring'],
 } as const;

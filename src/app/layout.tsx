@@ -1,17 +1,18 @@
 import './globals.css';
 
 import type { SocialData } from '@/types/socialData';
+import type { Technology } from '@/types/repository/technology';
 import type { DefaultProps } from '@/types/defaultProps';
 
 export { metadata } from '@/constants/metadata';
 import { USER_DATA } from '@/constants/userData';
+import { TECHNOLOGIES_DATA } from '@/constants/technologiesData';
 import { POPPINS, SPACE_GROTESK } from '@/constants/fonts';
 import { cn } from 'cn';
 
 import ThemeButton from '@/components/button/theme';
 import ExternalLink from '@/components/externalLink';
 import ImageContainer from '@/components/imageContainer';
-import TechnologyStack from './_technologyStack';
 
 export default function RootLayout({ children }: DefaultProps) {
   return (
@@ -63,7 +64,14 @@ function HeaderContainer() {
             {USER_DATA.role}
           </p>
 
-          <TechnologyStack technologies={USER_DATA.mainStack} />
+          <ul
+            aria-label="Main technologies"
+            className="border-light/35 bg-light/10 mt-3 flex w-fit items-center justify-center gap-3 rounded-full border px-4 py-2.5 shadow-md max-lg:hidden lg:gap-3.5 2xl:gap-4 2xl:px-5"
+          >
+            {USER_DATA.mainStack.map((technology) => (
+              <TechnologyItem key={technology} technology={technology} />
+            ))}
+          </ul>
         </section>
 
         <section className="flex gap-1.5 max-sm:justify-between sm:w-full sm:flex-wrap sm:gap-2.5 md:gap-3 lg:justify-center lg:gap-4">
@@ -71,6 +79,19 @@ function HeaderContainer() {
         </section>
       </div>
     </header>
+  );
+}
+
+function TechnologyItem({ technology }: { technology: Technology }) {
+  const { Icon } = TECHNOLOGIES_DATA[technology];
+
+  return (
+    <li>
+      <Icon
+        title={technology}
+        className="size-6 text-white/85 transition-colors duration-200 hover:text-white lg:size-7"
+      />
+    </li>
   );
 }
 
