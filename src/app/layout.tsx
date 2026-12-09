@@ -49,7 +49,7 @@ function HeaderContainer() {
         }}
         loading="eager"
         fetchPriority="high"
-        className="ring-light/25 size-26 overflow-hidden rounded-2xl ring-2 sm:size-30 md:size-34 lg:size-40 2xl:size-48"
+        className="ring-light/20 size-26 overflow-hidden rounded-2xl ring-2 sm:size-30 md:size-34 lg:size-40 2xl:size-48"
       />
 
       <div className="flex flex-col py-1 max-sm:justify-between sm:gap-3 sm:py-2 lg:w-full lg:items-center lg:gap-10 lg:pt-3">
@@ -80,12 +80,17 @@ function SocialLink({ Icon, name, href, colorStyles }: SocialData) {
       href={href}
       target="_blank"
       rel="noopener noreferrer"
+      aria-label={name}
       className={cn(
-        'group border-light/50 group flex size-9.25 flex-col items-center justify-center gap-2 rounded-md border-2 p-1 transition duration-400 hover:border active:border sm:size-9.5 md:size-11.5 lg:size-21 lg:shadow-md 2xl:size-26',
+        'group border-light/15 bg-dark/15 flex size-9.25 flex-col items-center justify-center gap-2 rounded-lg border bg-clip-padding p-1 transition duration-300 sm:size-9.5 md:size-11.5 lg:size-21 lg:shadow-md lg:shadow-black/15 2xl:size-26',
         colorStyles,
       )}
     >
-      <Icon className="size-full lg:size-9 lg:group-hover:scale-105 lg:group-active:scale-105 2xl:size-12" />
+      <Icon
+        aria-hidden
+        className="size-full lg:size-9 lg:group-hover:scale-105 lg:group-active:scale-105 2xl:size-12"
+      />
+
       <span className="text-sm font-semibold max-lg:hidden">{name}</span>
     </a>
   );

@@ -3,6 +3,7 @@
 @plugin '@tailwindcss/typography';
 
 @custom-variant dark (&:where(.dark, .dark *));
+@custom-variant hover (&:is(:hover, :focus-visible));
 
 @property --bg-base {
   syntax: '<color>';
@@ -111,8 +112,9 @@
     @apply font-secondary text-sm;
   }
 
+  a,
   button {
-    @apply cursor-pointer;
+    @apply cursor-pointer focus-visible:outline-none;
   }
 
   dialog {

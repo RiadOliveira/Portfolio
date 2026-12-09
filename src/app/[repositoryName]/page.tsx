@@ -91,7 +91,7 @@ function ActionButtons({ repositoryName }: { repositoryName: string }) {
         href="/"
         className="hover:bg-light/30 active:bg-light/30 size-10.5 rounded-md p-2 transition-normal duration-200 hover:scale-106 active:scale-106 xl:size-12"
       >
-        <MdArrowBackIosNew className="mt-0.5 size-6 xl:size-7.5" />
+        <MdArrowBackIosNew className="size-6 xl:size-7.5" />
       </Link>
 
       <div className="flex gap-4 md:gap-5">

@@ -15,6 +15,7 @@ export const COLORS_DATA: ColorsData = {
       color: 'text-red-300',
     },
   },
+
   orange: {
     container: 'bg-orange-500/25',
     card: 'from-orange-500/40 hover:from-orange-500/50 active:from-orange-500/50 hover:border-orange-300/60 active:border-orange-300/60',
@@ -26,6 +27,7 @@ export const COLORS_DATA: ColorsData = {
       color: 'text-orange-300',
     },
   },
+
   amber: {
     container: 'bg-amber-500/25',
     card: 'from-amber-500/40 hover:from-amber-500/50 active:from-amber-500/50 hover:border-amber-300/60 active:border-amber-300/60',
@@ -37,6 +39,7 @@ export const COLORS_DATA: ColorsData = {
       color: 'text-amber-300',
     },
   },
+
   yellow: {
     container: 'bg-yellow-500/25',
     card: 'from-yellow-500/40 hover:from-yellow-500/50 active:from-yellow-500/50 hover:border-yellow-300/60 active:border-yellow-300/60',
@@ -48,6 +51,7 @@ export const COLORS_DATA: ColorsData = {
       color: 'text-yellow-300',
     },
   },
+
   lime: {
     container: 'bg-lime-500/25',
     card: 'from-lime-500/40 hover:from-lime-500/50 active:from-lime-500/50 hover:border-lime-300/60 active:border-lime-300/60',
@@ -59,6 +63,7 @@ export const COLORS_DATA: ColorsData = {
       color: 'text-lime-300',
     },
   },
+
   green: {
     container: 'bg-green-500/25',
     card: 'from-green-500/40 hover:from-green-500/50 active:from-green-500/50 hover:border-green-300/60 active:border-green-300/60',
@@ -70,6 +75,7 @@ export const COLORS_DATA: ColorsData = {
       color: 'text-green-300',
     },
   },
+
   emerald: {
     container: 'bg-emerald-500/25',
     card: 'from-emerald-500/40 hover:from-emerald-500/50 active:from-emerald-500/50 hover:border-emerald-300/60 active:border-emerald-300/60',
@@ -81,6 +87,7 @@ export const COLORS_DATA: ColorsData = {
       color: 'text-emerald-300',
     },
   },
+
   teal: {
     container: 'bg-teal-500/25',
     card: 'from-teal-500/40 hover:from-teal-500/50 active:from-teal-500/50 hover:border-teal-300/60 active:border-teal-300/60',
@@ -92,6 +99,7 @@ export const COLORS_DATA: ColorsData = {
       color: 'text-teal-300',
     },
   },
+
   cyan: {
     container: 'bg-cyan-500/25',
     card: 'from-cyan-500/40 hover:from-cyan-500/50 active:from-cyan-500/50 hover:border-cyan-300/60 active:border-cyan-300/60',
@@ -103,6 +111,7 @@ export const COLORS_DATA: ColorsData = {
       color: 'text-cyan-300',
     },
   },
+
   sky: {
     container: 'bg-sky-500/25',
     card: 'from-sky-500/40 hover:from-sky-500/50 active:from-sky-500/50 hover:border-sky-300/60 active:border-sky-300/60',
@@ -114,6 +123,7 @@ export const COLORS_DATA: ColorsData = {
       color: 'text-sky-300',
     },
   },
+
   blue: {
     container: 'bg-blue-500/25',
     card: 'from-blue-500/40 hover:from-blue-500/50 active:from-blue-500/50 hover:border-blue-300/60 active:border-blue-300/60',
@@ -125,6 +135,7 @@ export const COLORS_DATA: ColorsData = {
       color: 'text-blue-300',
     },
   },
+
   indigo: {
     container: 'bg-indigo-500/25',
     card: 'from-indigo-500/40 hover:from-indigo-500/50 active:from-indigo-500/50 hover:border-indigo-300/60 active:border-indigo-300/60',
@@ -136,6 +147,7 @@ export const COLORS_DATA: ColorsData = {
       color: 'text-indigo-300',
     },
   },
+
   violet: {
     container: 'bg-violet-500/25',
     card: 'from-violet-500/40 hover:from-violet-500/50 active:from-violet-500/50 hover:border-violet-300/60 active:border-violet-300/60',
@@ -147,6 +159,7 @@ export const COLORS_DATA: ColorsData = {
       color: 'text-violet-300',
     },
   },
+
   purple: {
     container: 'bg-purple-500/25',
     card: 'from-purple-500/40 hover:from-purple-500/50 active:from-purple-500/50 hover:border-purple-300/60 active:border-purple-300/60',
@@ -158,6 +171,7 @@ export const COLORS_DATA: ColorsData = {
       color: 'text-purple-300',
     },
   },
+
   fuchsia: {
     container: 'bg-fuchsia-500/25',
     card: 'from-fuchsia-500/40 hover:from-fuchsia-500/50 active:from-fuchsia-500/50 hover:border-fuchsia-300/60 active:border-fuchsia-300/60',
@@ -169,6 +183,7 @@ export const COLORS_DATA: ColorsData = {
       color: 'text-fuchsia-300',
     },
   },
+
   pink: {
     container: 'bg-pink-500/25',
     card: 'from-pink-500/40 hover:from-pink-500/50 active:from-pink-500/50 hover:border-pink-300/60 active:border-pink-300/60',
@@ -180,6 +195,7 @@ export const COLORS_DATA: ColorsData = {
       color: 'text-pink-300',
     },
   },
+
   rose: {
     container: 'bg-rose-500/25',
     card: 'from-rose-500/40 hover:from-rose-500/50 active:from-rose-500/50 hover:border-rose-300/60 active:border-rose-300/60',
