@@ -347,12 +347,6 @@
 }
 
 @utility scroll-fade {
-  -webkit-mask-image: linear-gradient(to bottom,
-      transparent,
-      black 24px,
-      black calc(100% - 24px),
-      transparent);
-
   mask-image: linear-gradient(to bottom,
       transparent,
       black 24px,
