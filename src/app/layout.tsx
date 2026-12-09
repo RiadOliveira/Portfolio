@@ -20,7 +20,7 @@ export default function RootLayout({ children }: DefaultProps) {
           <HeaderContainer />
 
           <main className="bg-light/10 dark:bg-light/8 border-light/10 relative flex flex-1 flex-col overflow-y-hidden rounded-lg border px-4 shadow-lg shadow-black/10 transition-colors duration-300 sm:h-full sm:max-h-100 sm:max-w-[54%] md:max-h-11/12 lg:max-w-122 lg:px-6 xl:max-w-220.5 2xl:max-w-222.5">
-            <div className="border-light/60 absolute left-4 flex h-14 w-[calc(100%-2rem)] items-center justify-end border-b-2 pt-0.5 sm:h-12 md:h-14 lg:left-6 lg:h-15.5 lg:w-[calc(100%-3rem)] lg:border-b-[3px]">
+            <div className="border-light/20 absolute left-4 flex h-14 w-[calc(100%-2rem)] items-center justify-end border-b pt-0.5 sm:h-12 md:h-14 lg:left-6 lg:h-15.5 lg:w-[calc(100%-3rem)]">
               <ThemeButton />
             </div>
 
