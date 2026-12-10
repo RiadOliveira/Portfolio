@@ -5,8 +5,8 @@ import { getShowcasedRepositories } from '@/services/getShowcasedRepositories';
 export async function findRepositoryFromParams({
   params,
 }: RepositoryPageParams) {
-  const { repositoryName } = await params;
+  const { repository } = await params;
 
   const repositories = await getShowcasedRepositories();
-  return repositories.find(({ name }) => name === repositoryName);
+  return repositories.find(({ name }) => name === repository);
 }

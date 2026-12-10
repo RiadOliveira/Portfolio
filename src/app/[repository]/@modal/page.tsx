@@ -11,8 +11,8 @@ import ReactMarkdown from 'react-markdown';
 type ReadmeImageProps = React.ComponentProps<'img'> & { node?: unknown };
 
 export default async function Page({ params }: RepositoryPageParams) {
-  const { repositoryName } = await params;
-  const readmeContent = await fetchReadme(repositoryName);
+  const { repository } = await params;
+  const readmeContent = await fetchReadme(repository);
 
   return (
     <div className="prose prose-sm scroll-fade dark:prose-invert text-dark dark:text-light no-scroll-bg min-w-full overflow-y-scroll p-5 transition-colors duration-300">

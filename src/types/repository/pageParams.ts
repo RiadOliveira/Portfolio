@@ -1,3 +1,3 @@
 export type RepositoryPageParams = {
-  params: Promise<{ repositoryName: string }>;
+  params: Promise<{ repository: string }>;
 };
