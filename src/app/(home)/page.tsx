@@ -25,7 +25,7 @@ export default async function Page() {
     <>
       <MainTitle>Portfolio Projects</MainTitle>
 
-      <ul className="no-scrollbar scroll-fade mt-1 grid gap-5 overflow-y-scroll px-2.5 pt-3.5 pb-8 max-sm:snap-y max-sm:scroll-pt-3.5 xl:grid-cols-2">
+      <ul className="no-scrollbar scroll-fade mt-1 grid gap-5 overflow-y-scroll px-2.5 pt-3.5 pb-8.5 max-sm:snap-y max-sm:scroll-pt-3.5 xl:grid-cols-2">
         {repositories.map((repository, index) => (
           <RepositoryCard
             key={repository.id}

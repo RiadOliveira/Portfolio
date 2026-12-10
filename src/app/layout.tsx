@@ -83,12 +83,12 @@ function HeaderContainer() {
 }
 
 function TechnologyItem({ technology }: { technology: Technology }) {
-  const { Icon } = TECHNOLOGIES_DATA[technology];
+  const { name, Icon } = TECHNOLOGIES_DATA[technology];
 
   return (
     <li>
       <Icon
-        title={technology}
+        title={name}
         className="size-6 text-white/85 transition-colors duration-200 hover:text-white lg:size-7"
       />
     </li>

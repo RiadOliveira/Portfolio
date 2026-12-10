@@ -3,6 +3,7 @@ import type { RepositoryPageParams } from '@/types/repository/pageParams';
 
 import { COLORS_DATA } from '@/constants/colorsData';
 import { URL_GENERATOR } from '@/utils/urlGenerator';
+import { TECHNOLOGIES_DATA } from '@/constants/technologiesData';
 import { IoReader } from 'react-icons/io5';
 import { FaGithub } from 'react-icons/fa';
 import { MdArrowBackIosNew } from 'react-icons/md';
@@ -11,7 +12,6 @@ import { redirect } from 'next/navigation';
 import { findRepositoryFromParams } from '@/utils/findRepositoryFromParams';
 
 import Link from 'next/link';
-import Image from 'next/image';
 import MainTitle from '@/components/mainTitle';
 import ExternalLink from '@/components/externalLink';
 import ImageContainer from '@/components/imageContainer';
@@ -29,29 +29,32 @@ export default async function Page(params: RepositoryPageParams) {
     <>
       <MainTitle>{showcase.title}</MainTitle>
 
-      <section className="no-scrollbar scroll-fade relative flex flex-1 flex-col items-center justify-between overflow-y-scroll pt-3 max-sm:px-1.5">
-        <div className="flex flex-col items-center sm:max-w-[96%] lg:max-w-[98.5%]">
-          <p className="mb-4.5 text-base text-pretty lg:mb-6 lg:text-lg xl:mb-3.5 2xl:mb-7">
+      <section className="no-scrollbar scroll-fade relative mt-1 flex flex-1 flex-col items-center justify-between gap-5 overflow-y-scroll p-2.5 pb-8.5 xl:gap-10">
+        <div className="space-y-5">
+          <p className="text-base text-pretty lg:text-lg">
             {showcase.extendedDescription}
           </p>
 
-          <div className="flex items-center gap-4 max-xl:flex-col">
+          <div className="max-xl:space-y-4 xl:grid xl:grid-cols-3 xl:gap-4">
             <div
               className={cn(
                 container,
-                'border-light/40 w-full rounded-md border shadow-md lg:max-w-135 lg:border-2 xl:max-w-137.5',
+                'border-light/25 bg-dark/25 flex w-full flex-col overflow-hidden rounded-lg border bg-linear-to-t bg-clip-padding shadow-md shadow-black/15 xl:col-span-2',
               )}
             >
               <ImageContainer
                 src={URL_GENERATOR.repositoryImage(showcase)}
                 alt={name}
-                sizes={{ defaultSize: '100%' }}
+                sizes={{
+                  defaultSize: '550px',
+                  widthThreshholds: { sm: '90vw', lg: '50vw', xl: '440px' },
+                }}
                 loading="eager"
                 fetchPriority="high"
-                className="aspect-video overflow-hidden rounded-t-md shadow-md"
+                className="aspect-video overflow-hidden rounded-br-4xl shadow"
               />
 
-              <TechnologyBadges technologies={showcase.technologies} />
+              <TechnologyChips technologies={showcase.technologies} />
             </div>
 
             <RepositoryFeatures
@@ -67,27 +70,32 @@ export default async function Page(params: RepositoryPageParams) {
   );
 }
 
-function TechnologyBadges({ technologies }: { technologies: Technology[] }) {
+function TechnologyChips({ technologies }: { technologies: Technology[] }) {
   return (
-    <div className="flex flex-wrap justify-center gap-2 rounded-b-md p-3 xl:h-27 2xl:gap-3 2xl:p-4">
-      {technologies.map((technology) => (
-        <Image
-          key={technology}
-          src={URL_GENERATOR.technologyBadge(technology)}
-          alt={technology}
-          width={100}
-          height={28}
-          className="h-7 w-auto rounded shadow 2xl:h-8"
-          unoptimized
-        />
-      ))}
-    </div>
+    <ul
+      aria-label="Technologies"
+      className="flex flex-wrap content-center justify-center gap-2 p-3 xl:min-h-27 2xl:gap-2.5 2xl:p-4"
+    >
+      {technologies.map((technology) => {
+        const { name, Icon } = TECHNOLOGIES_DATA[technology];
+
+        return (
+          <li
+            key={technology}
+            className="border-light/20 bg-light/8 flex h-8 items-center gap-1.5 rounded-full border px-3 text-[13px] font-medium"
+          >
+            <Icon aria-hidden className="size-4 text-white/90" />
+            <span>{name}</span>
+          </li>
+        );
+      })}
+    </ul>
   );
 }
 
 function ActionButtons({ repositoryName }: { repositoryName: string }) {
   return (
-    <div className="flex w-full justify-between pt-6.5 pb-6 pl-1 md:px-3 lg:px-2 xl:px-2 xl:pt-10 2xl:px-1.5">
+    <div className="flex w-full justify-between">
       <Link
         href="/"
         className="hover:bg-light/30 active:bg-light/30 size-10.5 rounded-md p-2 transition-normal duration-200 hover:scale-106 active:scale-106 xl:size-12"

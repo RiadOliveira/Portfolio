@@ -5,7 +5,7 @@ type ColorsData = { [key in HighlightColor]: ColorStyles<key> };
 
 export const COLORS_DATA: ColorsData = {
   red: {
-    container: 'bg-red-500/25',
+    container: 'from-red-500/40',
     card: 'from-red-500/40 hover:from-red-500/50 active:from-red-500/50 hover:border-red-300/60 active:border-red-300/60',
     modal: 'from-red-600 to-red-500 shadow-red-700/40',
     scrollbar:
@@ -17,7 +17,7 @@ export const COLORS_DATA: ColorsData = {
   },
 
   orange: {
-    container: 'bg-orange-500/25',
+    container: 'from-orange-500/40',
     card: 'from-orange-500/40 hover:from-orange-500/50 active:from-orange-500/50 hover:border-orange-300/60 active:border-orange-300/60',
     modal: 'from-orange-600 to-orange-500 shadow-orange-700/40',
     scrollbar:
@@ -29,7 +29,7 @@ export const COLORS_DATA: ColorsData = {
   },
 
   amber: {
-    container: 'bg-amber-500/25',
+    container: 'from-amber-500/40',
     card: 'from-amber-500/40 hover:from-amber-500/50 active:from-amber-500/50 hover:border-amber-300/60 active:border-amber-300/60',
     modal: 'from-amber-600 to-amber-500 shadow-amber-700/40',
     scrollbar:
@@ -41,7 +41,7 @@ export const COLORS_DATA: ColorsData = {
   },
 
   yellow: {
-    container: 'bg-yellow-500/25',
+    container: 'from-yellow-500/40',
     card: 'from-yellow-500/40 hover:from-yellow-500/50 active:from-yellow-500/50 hover:border-yellow-300/60 active:border-yellow-300/60',
     modal: 'from-yellow-600 to-yellow-500 shadow-yellow-700/40',
     scrollbar:
@@ -53,7 +53,7 @@ export const COLORS_DATA: ColorsData = {
   },
 
   lime: {
-    container: 'bg-lime-500/25',
+    container: 'from-lime-500/40',
     card: 'from-lime-500/40 hover:from-lime-500/50 active:from-lime-500/50 hover:border-lime-300/60 active:border-lime-300/60',
     modal: 'from-lime-600 to-lime-500 shadow-lime-700/40',
     scrollbar:
@@ -65,7 +65,7 @@ export const COLORS_DATA: ColorsData = {
   },
 
   green: {
-    container: 'bg-green-500/25',
+    container: 'from-green-500/40',
     card: 'from-green-500/40 hover:from-green-500/50 active:from-green-500/50 hover:border-green-300/60 active:border-green-300/60',
     modal: 'from-green-600 to-green-500 shadow-green-700/40',
     scrollbar:
@@ -77,7 +77,7 @@ export const COLORS_DATA: ColorsData = {
   },
 
   emerald: {
-    container: 'bg-emerald-500/25',
+    container: 'from-emerald-500/40',
     card: 'from-emerald-500/40 hover:from-emerald-500/50 active:from-emerald-500/50 hover:border-emerald-300/60 active:border-emerald-300/60',
     modal: 'from-emerald-600 to-emerald-500 shadow-emerald-700/40',
     scrollbar:
@@ -89,7 +89,7 @@ export const COLORS_DATA: ColorsData = {
   },
 
   teal: {
-    container: 'bg-teal-500/25',
+    container: 'from-teal-500/40',
     card: 'from-teal-500/40 hover:from-teal-500/50 active:from-teal-500/50 hover:border-teal-300/60 active:border-teal-300/60',
     modal: 'from-teal-600 to-teal-500 shadow-teal-700/40',
     scrollbar:
@@ -101,7 +101,7 @@ export const COLORS_DATA: ColorsData = {
   },
 
   cyan: {
-    container: 'bg-cyan-500/25',
+    container: 'from-cyan-500/40',
     card: 'from-cyan-500/40 hover:from-cyan-500/50 active:from-cyan-500/50 hover:border-cyan-300/60 active:border-cyan-300/60',
     modal: 'from-cyan-600 to-cyan-500 shadow-cyan-700/40',
     scrollbar:
@@ -113,7 +113,7 @@ export const COLORS_DATA: ColorsData = {
   },
 
   sky: {
-    container: 'bg-sky-500/25',
+    container: 'from-sky-500/40',
     card: 'from-sky-500/40 hover:from-sky-500/50 active:from-sky-500/50 hover:border-sky-300/60 active:border-sky-300/60',
     modal: 'from-sky-600 to-sky-500 shadow-sky-700/40',
     scrollbar:
@@ -125,7 +125,7 @@ export const COLORS_DATA: ColorsData = {
   },
 
   blue: {
-    container: 'bg-blue-500/25',
+    container: 'from-blue-500/40',
     card: 'from-blue-500/40 hover:from-blue-500/50 active:from-blue-500/50 hover:border-blue-300/60 active:border-blue-300/60',
     modal: 'from-blue-600 to-blue-500 shadow-blue-700/40',
     scrollbar:
@@ -137,7 +137,7 @@ export const COLORS_DATA: ColorsData = {
   },
 
   indigo: {
-    container: 'bg-indigo-500/25',
+    container: 'from-indigo-500/40',
     card: 'from-indigo-500/40 hover:from-indigo-500/50 active:from-indigo-500/50 hover:border-indigo-300/60 active:border-indigo-300/60',
     modal: 'from-indigo-600 to-indigo-500 shadow-indigo-700/40',
     scrollbar:
@@ -149,7 +149,7 @@ export const COLORS_DATA: ColorsData = {
   },
 
   violet: {
-    container: 'bg-violet-500/25',
+    container: 'from-violet-500/40',
     card: 'from-violet-500/40 hover:from-violet-500/50 active:from-violet-500/50 hover:border-violet-300/60 active:border-violet-300/60',
     modal: 'from-violet-600 to-violet-500 shadow-violet-700/40',
     scrollbar:
@@ -161,7 +161,7 @@ export const COLORS_DATA: ColorsData = {
   },
 
   purple: {
-    container: 'bg-purple-500/25',
+    container: 'from-purple-500/40',
     card: 'from-purple-500/40 hover:from-purple-500/50 active:from-purple-500/50 hover:border-purple-300/60 active:border-purple-300/60',
     modal: 'from-purple-600 to-purple-500 shadow-purple-700/40',
     scrollbar:
@@ -173,7 +173,7 @@ export const COLORS_DATA: ColorsData = {
   },
 
   fuchsia: {
-    container: 'bg-fuchsia-500/25',
+    container: 'from-fuchsia-500/40',
     card: 'from-fuchsia-500/40 hover:from-fuchsia-500/50 active:from-fuchsia-500/50 hover:border-fuchsia-300/60 active:border-fuchsia-300/60',
     modal: 'from-fuchsia-600 to-fuchsia-500 shadow-fuchsia-700/40',
     scrollbar:
@@ -185,7 +185,7 @@ export const COLORS_DATA: ColorsData = {
   },
 
   pink: {
-    container: 'bg-pink-500/25',
+    container: 'from-pink-500/40',
     card: 'from-pink-500/40 hover:from-pink-500/50 active:from-pink-500/50 hover:border-pink-300/60 active:border-pink-300/60',
     modal: 'from-pink-600 to-pink-500 shadow-pink-700/40',
     scrollbar:
@@ -197,7 +197,7 @@ export const COLORS_DATA: ColorsData = {
   },
 
   rose: {
-    container: 'bg-rose-500/25',
+    container: 'from-rose-500/40',
     card: 'from-rose-500/40 hover:from-rose-500/50 active:from-rose-500/50 hover:border-rose-300/60 active:border-rose-300/60',
     modal: 'from-rose-600 to-rose-500 shadow-rose-700/40',
     scrollbar:
